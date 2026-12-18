@@ -77,6 +77,9 @@ A personal developer bookmark & link collection, organized for rapid reference.
 - [GoatCounter](https://www.goatcounter.com/) — Lightweight, privacy-first analytics (self-hostable)
 - [Plausible](https://plausible.io/) — Simple, privacy-focused analytics
 
+#### Semantic Layer
+- [Cube](https://docs.cube.dev/docs/introduction) - Analytics platform built on a semantic layer
+
 ---
 
 ## Backend / API
